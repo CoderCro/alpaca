@@ -336,13 +336,13 @@ class MarketDataService:
         )
 
         if self._is_crypto(symbol):
-            volumes = rng.randint(
+            volumes = rng.integers(
                 5_000_000,
                 45_000_000,
                 size=limit
             )
         else:
-            volumes = rng.randint(
+            volumes = rng.integers(
                 1_000_000,
                 10_000_000,
                 size=limit
