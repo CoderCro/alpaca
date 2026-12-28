@@ -132,6 +132,7 @@ class DiscoveryAgent:
             "invalidation_conditions": base["invalidation_conditions"],
             "edge_score": 50.0,
             "status": "WATCH",
+            "allocation_pct": 0.0,
             "parent_strategy_id": variant_from_failed_id
         }
 
